@@ -181,6 +181,13 @@ p { color: var(--muted); }
 }
 
 /* Print / Save as PDF */
+/* Hero: name above the role headline, availability in plain text */
+.hero-name { margin-bottom: 14px; color: var(--accent-dark); font-family: "Manrope", sans-serif; font-size: clamp(1.05rem, 2vw, 1.3rem); font-weight: 800; }
+.hero h1, html[lang="el"] .hero h1 { font-size: clamp(2.5rem, 5.4vw, 5rem); }
+.hero-support { max-width: 690px; margin-top: 14px; }
+.hero-meta { max-width: 690px; margin-top: 14px; font-size: .95rem; }
+.hero-meta strong { color: var(--text); }
+
 @media print {
   @page { margin: 14mm; }
   body { background: white; font-size: 10.5pt; line-height: 1.5; }
@@ -193,10 +200,14 @@ p { color: var(--muted); }
   .avatar { width: 110px; box-shadow: none; border-radius: 50%; }
   h1 { font-size: 26pt; } h2 { font-size: 16pt; } h3 { font-size: 11.5pt; }
   .lead { font-size: 11pt; margin-top: 8px; }
+  .hero-name { margin-bottom: 4px; font-size: 13pt; }
+  .hero h1, html[lang="el"] .hero h1 { font-size: 24pt; }
+  .hero-support, .hero-meta { margin-top: 6px; font-size: 10pt; }
   .facts { grid-template-columns: repeat(4, 1fr); gap: 8px; }
   .facts strong { font-size: 15pt; }
   .intro, .split, .education { grid-template-columns: 1fr; gap: 6px; }
-  .experience-item { grid-template-columns: 160px 1fr; gap: 16px; padding: 10px 0; break-inside: avoid; }
+  .experience-item { grid-template-columns: 160px 1fr; gap: 16px; padding: 10px 0; }
+  .experience-item li { break-inside: avoid; }
   .projects-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
   .project-card { border: 1px solid var(--border); border-radius: 8px; break-inside: avoid; }
   .project-info { padding: 10px; }
@@ -218,7 +229,7 @@ p { color: var(--muted); }
   .skill-groups > div { padding: 10px; background: none; }
   .contact h2 { color: var(--text); }
   .contact > p:not(.eyebrow) { color: var(--muted); }
-  .contact::after { content: "kotsaggelop@gmail.com · +30 698 040 9554 · kotskots.github.io"; display: block; margin-top: 6px; font-weight: 700; }
+  .contact::after { content: "kotsaggelop@gmail.com · +30 698 040 9554 · kotskots.github.io · linkedin.com/in/konstantinos-angelopoulos-b0b09991"; display: block; margin-top: 6px; font-weight: 700; }
   .eyebrow { margin-bottom: 6px; }
   h2, h3, .eyebrow, .section-heading { break-after: avoid; page-break-after: avoid; }
   .section-heading { margin-bottom: 10px; }
